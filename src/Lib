@@ -1,0 +1,65 @@
+export interface JobListing {
+  id: string;
+  title: string;
+  company: string;
+  location: string;
+  salaryRange: { min: number; max: number; currency: string };
+  skillsRequired: string[];
+  experienceRequired: number;
+  educationRequired: string[];
+  workMode: 'remote' | 'hybrid' | 'onsite';
+  source: string;
+  postedDate: Date;
+  description: string;
+  parsedSkills: { skill: string; weight: number }[];
+  urgency: 'high' | 'medium' | 'low';
+}
+
+export const mockJobListings: JobListing[] = [
+  {
+    id: 'job-1',
+    title: 'Senior Full Stack Developer',
+    company: 'TechCorp Dubai',
+    location: 'Dubai, UAE',
+    salaryRange: { min: 25000, max: 35000, currency: 'AED' },
+    skillsRequired: ['React', 'Node.js', 'TypeScript', 'AWS', 'MongoDB', 'Next.js'],
+    experienceRequired: 5,
+    educationRequired: ['Bachelor in Computer Science'],
+    workMode: 'hybrid',
+    source: 'LinkedIn',
+    postedDate: new Date('2024-11-15'),
+    description: 'Leading fintech company seeking experienced full-stack developer for digital transformation projects. Must have cloud experience and modern framework expertise.',
+    parsedSkills: [
+      { skill: 'React', weight: 0.9 },
+      { skill: 'Node.js', weight: 0.8 },
+      { skill: 'TypeScript', weight: 0.7 },
+      { skill: 'AWS', weight: 0.6 },
+      { skill: 'MongoDB', weight: 0.5 },
+      { skill: 'Next.js', weight: 0.6 }
+    ],
+    urgency: 'high'
+  },
+  {
+    id: 'job-2', 
+    title: 'DevOps Engineer',
+    company: 'CloudSolutions Riyadh',
+    location: 'Riyadh, KSA',
+    salaryRange: { min: 30000, max: 40000, currency: 'SAR' },
+    skillsRequired: ['Kubernetes', 'Docker', 'Terraform', 'CI/CD', 'AWS', 'Linux'],
+    experienceRequired: 4,
+    educationRequired: ['Bachelor in IT/Computer Science'],
+    workMode: 'remote',
+    source: 'Bayt',
+    postedDate: new Date('2024-11-10'),
+    description: 'Join our infrastructure team to build scalable cloud platforms. Strong containerization and automation skills required.',
+    parsedSkills: [
+      { skill: 'Kubernetes', weight: 0.9 },
+      { skill: 'Docker', weight: 0.8 },
+      { skill: 'Terraform', weight: 0.7 },
+      { skill: 'CI/CD', weight: 0.6 },
+      { skill: 'AWS', weight: 0.8 },
+      { skill: 'Linux', weight: 0.5 }
+    ],
+    urgency: 'medium'
+  }
+];

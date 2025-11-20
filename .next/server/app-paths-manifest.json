@@ -1,0 +1,14 @@
+{
+  "/_not-found": "app/_not-found.js",
+  "/Dashbaord/page": "app/Dashbaord/page.js",
+  "/onboarding/final-eq/page": "app/onboarding/final-eq/page.js",
+  "/onboarding/full-stack/page": "app/onboarding/full-stack/page.js",
+  "/onboarding/gap-analysis/page": "app/onboarding/gap-analysis/page.js",
+  "/onboarding/landing/page": "app/onboarding/landing/page.js",
+  "/onboarding/resume-upload/page": "app/onboarding/resume-upload/page.js",
+  "/onboarding/scoring/page": "app/onboarding/scoring/page.js",
+  "/onboarding/viewing/page": "app/onboarding/viewing/page.js",
+  "/page": "app/page.js",
+  "/recruiter/page": "app/recruiter/page.js",
+  "/split-view/page": "app/split-view/page.js"
+}
